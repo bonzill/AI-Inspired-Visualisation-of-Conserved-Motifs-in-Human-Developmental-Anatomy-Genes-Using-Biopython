@@ -1,0 +1,10 @@
+id,gene,species,motif_pos
+human_HOXA1,HOXA1,human,240
+mouse_HOXA1,HOXA1,mouse,240
+zebrafish_HOXA1,HOXA1,zebrafish,240
+human_SHH,SHH,human,60
+mouse_SHH,SHH,mouse,60
+zebrafish_SHH,SHH,zebrafish,60
+human_BMP4,BMP4,human,320
+mouse_BMP4,BMP4,mouse,320
+zebrafish_BMP4,BMP4,zebrafish,320

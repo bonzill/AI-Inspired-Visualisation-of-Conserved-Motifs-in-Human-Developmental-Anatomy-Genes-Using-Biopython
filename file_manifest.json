@@ -1,0 +1,15 @@
+[
+  "sim_biopython_visualization/simulated_sequences.fasta",
+  "sim_biopython_visualization/metadata.csv",
+  "sim_biopython_visualization/conservation_by_position.csv",
+  "sim_biopython_visualization/conserved_windows.txt",
+  "sim_biopython_visualization/motif_search_results.csv",
+  "sim_biopython_visualization/features.csv",
+  "sim_biopython_visualization/decision_tree_rules.txt",
+  "sim_biopython_visualization/classification_report.txt",
+  "sim_biopython_visualization/conservation_plot.png",
+  "sim_biopython_visualization/motif_positions.png",
+  "sim_biopython_visualization/dendrogram.png",
+  "sim_biopython_visualization/run_simulated_biopython_analysis.py",
+  "sim_biopython_visualization/structured_abstract.txt"
+]

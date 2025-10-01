@@ -1,0 +1,10 @@
+Accuracy: 0.333\n\n              precision    recall  f1-score   support
+
+           0       0.50      0.50      0.50         2
+           1       0.00      0.00      0.00         1
+
+    accuracy                           0.33         3
+   macro avg       0.25      0.25      0.25         3
+weighted avg       0.33      0.33      0.33         3
+\nConfusion matrix:\n[[1 1]
+ [1 0]]\n

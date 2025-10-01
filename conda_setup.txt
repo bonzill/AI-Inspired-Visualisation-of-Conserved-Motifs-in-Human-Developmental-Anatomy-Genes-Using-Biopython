@@ -1,0 +1,7 @@
+# Conda environment setup (run in your terminal)
+conda create -n bioai_real python=3.9 -y
+conda activate bioai_real
+conda install -c conda-forge biopython numpy pandas matplotlib scikit-learn scipy pillow -y
+# Optional: install MUSCLE or ClustalW for alignments
+# On Ubuntu you can often: sudo apt-get install muscle clustalw
+# Alternatively download MUSCLE from https://www.drive5.com/muscle/ and place in PATH

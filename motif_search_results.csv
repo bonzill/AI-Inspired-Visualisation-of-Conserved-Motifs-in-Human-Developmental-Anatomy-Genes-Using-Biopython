@@ -1,0 +1,10 @@
+id,gene,motif,positions
+human_HOXA1,HOXA1,WFQNRR,[241]
+mouse_HOXA1,HOXA1,WFQNRR,[241]
+zebrafish_HOXA1,HOXA1,WFQNRR,[]
+human_SHH,SHH,KRRR,[61]
+mouse_SHH,SHH,KRRR,[61]
+zebrafish_SHH,SHH,KRRR,[]
+human_BMP4,BMP4,RGRR,[321]
+mouse_BMP4,BMP4,RGRR,[321]
+zebrafish_BMP4,BMP4,RGRR,[]

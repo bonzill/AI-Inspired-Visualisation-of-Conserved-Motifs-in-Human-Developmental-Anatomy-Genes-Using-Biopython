@@ -1,0 +1,7 @@
+|--- pct_polar <= 0.28
+|   |--- class: 1
+|--- pct_polar >  0.28
+|   |--- pct_hydrophobic <= 0.38
+|   |   |--- class: 1
+|   |--- pct_hydrophobic >  0.38
+|   |   |--- class: 0

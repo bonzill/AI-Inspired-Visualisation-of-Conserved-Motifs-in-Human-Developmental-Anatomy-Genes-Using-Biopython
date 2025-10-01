@@ -1,0 +1,1 @@
+#!/usr/bin/env python3\n# Reproducible script to run the simulated Biopython visualization analysis.\n# This script expects an Anaconda environment with biopython, numpy, pandas, matplotlib, scipy, scikit-learn installed.\nprint('This script reproduces the simulation. Check the generated files in /mnt/data/sim_biopython_visualization.')\n

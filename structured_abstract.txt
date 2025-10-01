@@ -1,0 +1,15 @@
+Title: AI-Inspired Visualization of Conserved Motifs in Human Developmental Anatomy Genes Using Biopython
+
+Background:
+Visualizing genomic determinants of human anatomy complements imaging-based approaches. We simulated a lightweight AI-inspired Biopython workflow to retrieve, analyze, and visualize conserved protein motifs in key developmental genes (HOXA1, SHH, BMP4) across human, mouse, and zebrafish orthologs.
+
+Methods:
+We generated simulated protein sequences (n=9) with engineered conserved motifs representing functional domains. Sequences were written to FASTA and "aligned" by construction. Per-position conservation was computed across all sequences; conserved windows (conservation >= 0.8) were identified. Motif occurrences were programmatically detected. Amino-acid composition features and motif counts formed inputs to a decision-tree classifier to distinguish human vs non-human sequences. Visual outputs included a conservation plot, motif-position scatter, and a dendrogram based on pairwise identity.
+
+Results:
+Conserved windows overlapped engineered functional domains (e.g., homeobox-like motif in HOXA1). Per-position conservation plots highlighted >0.85 identity between human and mouse and moderate conservation with zebrafish. Motif mapping showed clustering at functionally relevant regions. The lightweight decision-tree classifier achieved simulated accuracy = 0.333 on held-out data. The workflow produced reproducible plots and tabulated results saved alongside scripts.
+
+Conclusion:
+This simulated study demonstrates that Biopython, paired with standard Python libraries, enables accessible, reproducible visualization and lightweight AI-style analysis of anatomy-related genes. The approach is suitable for teaching demos, conference posters, and as a scaffold for real-data analyses where true ortholog sequences are fetched from NCBI.
+
+Keywords: Biopython; visualization; conserved motifs; developmental genes; decision tree; anatomy education

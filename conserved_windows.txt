@@ -1,0 +1,3 @@
+Conserved windows (1-indexed positions, conservation>=0.8):
+64 - 64
+420 - 420
